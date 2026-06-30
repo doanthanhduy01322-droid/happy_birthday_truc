@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Trúc ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= Background ================= -->
+
+    <div class="stars"></div>
+
+    <div class="moon"></div>
+
+    <div class="cloud c1"></div>
+
+    <div class="cloud c2"></div>
+
+    <!-- ================= Đăng nhập ================= -->
+
+    <section id="loginPage" class="page active">
+
+        <div class="card">
+
+            <h1>🎁</h1>
+
+            <h2>Có một món quà dành riêng cho Trúc</h2>
+
+            <p>
+
+                Hãy nhập mật khẩu để mở món quà nhé 💜
+
+            </p>
+
+            <input
+
+                id="password"
+
+                type="password"
+
+                placeholder="Nhập mật khẩu">
+
+            <button onclick="checkPassword()">
+
+                MỞ MÓN QUÀ
+
+            </button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= Hộp quà ================= -->
+
+    <section id="giftPage" class="page">
+
+        <h1>Happy Birthday ✨</h1>
+
+        <p>
+
+            Có một món quà nhỏ đang chờ Trúc.
+
+            <br><br>
+
+            Chạm vào hộp quà để mở nhé ❤️
+
+        </p>
+
+        <div class="gift-box"
+
+             onclick="openGift()">
+
+            <div class="lid"></div>
+
+            <div class="box"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= Phong thư ================= -->
+
+    <section id="letterPage" class="page">
+
+        <div
+
+            class="letter"
+
+            onclick="openLetter()">
+
+            💌
+
+        </div>
+
+
+        <div id="letterContent">
+
+            <h2>
+
+                Happy Birthday Trúc ❤️
+
+            </h2>
+
+            <p id="typing"></p>
+
+            <button onclick="showCake()">
+
+                Tiếp tục ✨
+
+            </button>
+
+        </div>
+
+    </section>
+        <!-- ================= BÁNH SINH NHẬT ================= -->
+
+    <section id="cakePage" class="page">
+
+        <h1>Happy Birthday Trúc 🎂</h1>
+
+        <p>
+
+            Hãy nhắm mắt lại...
+
+            <br><br>
+
+            Ước một điều thật đẹp
+
+            <br>
+
+            rồi nhấn vào ngọn nến để thổi nhé ✨
+
+        </p>
+
+        <div class="cake">
+
+            <div class="top-layer"></div>
+
+            <div class="bottom-layer"></div>
+
+            <div class="candle">
+
+                <div id="flame" class="flame"></div>
+
+            </div>
+
+        </div>
+
+        <div id="wishText"></div>
+
+    </section>
+
+    <!-- ================= LỜI CHÚC ================= -->
+
+    <section id="finishPage" class="page">
+
+        <div class="card">
+
+            <h1>💖</h1>
+
+            <h2>Happy Birthday Trúc</h2>
+
+            <p>
+
+                Chúc điều ước vừa rồi
+
+                sẽ trở thành hiện thực.
+
+                <br><br>
+
+                Chúc Trúc luôn mạnh khỏe.
+
+                <br>
+
+                Luôn vui vẻ.
+
+                <br>
+
+                Luôn hạnh phúc.
+
+                <br>
+
+                Luôn gặp nhiều may mắn.
+
+                <br>
+
+                Và luôn được mọi người yêu thương.
+
+                <br><br>
+
+                Mong rằng tuổi mới
+
+                sẽ mang đến thật nhiều
+
+                tiếng cười,
+
+                niềm vui
+
+                và những điều tốt đẹp.
+
+                <br><br>
+
+                Cảm ơn Trúc
+
+                vì đã dành thời gian
+
+                xem hết món quà nhỏ này. ❤️
+
+            </p>
+
+            <button onclick="finishMessage()">
+
+                Tiếp tục 🌙
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TRANG KẾT ================= -->
+
+    <section id="endPage" class="page">
+
+        <div class="card">
+
+            <h1>🌙</h1>
+
+            <h2>
+
+                Nếu hôm nay Trúc đã mỉm cười,
+
+                thì món quà này
+
+                đã hoàn thành nhiệm vụ của nó.
+
+            </h2>
+
+            <p>
+
+                Chúc Trúc có
+
+                một tuổi mới
+
+                thật rực rỡ
+
+                và luôn hạnh phúc.
+                “Tuổi mới rồi, Trúc đừng khóc nhiều nữa nhé. Nụ cười của Trúc đẹp hơn rất nhiều đó ❤️”
+
+                <br><br>
+
+                ❤️ Happy Birthday ❤️
+
+            </p>
+
+        </div>
+
+    </section>
+        <!-- ================= FOOTER ================= -->
+
+  
+
+    <!-- ================= HIỆU ỨNG ================= -->
+
+    <div id="heartContainer"></div>
+
+    <div id="confettiContainer"></div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

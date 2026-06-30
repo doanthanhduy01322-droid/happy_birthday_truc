@@ -1,0 +1,897 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Quicksand',sans-serif;
+
+    background:linear-gradient(180deg,#5568d8,#798cff,#c4b8ff);
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+}
+
+/* ========================= */
+/* BACKGROUND */
+/* ========================= */
+
+.stars{
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:35px 35px;
+
+    opacity:.35;
+
+    animation:starsMove 40s linear infinite;
+
+    z-index:-5;
+
+}
+
+@keyframes starsMove{
+
+    to{
+
+        transform:translateY(40px);
+
+    }
+
+}
+
+.moon{
+
+    position:fixed;
+
+    width:120px;
+
+    height:120px;
+
+    top:40px;
+
+    right:50px;
+
+    border-radius:50%;
+
+    background:#fff7be;
+
+    box-shadow:
+    0 0 20px white,
+    0 0 50px white;
+
+    z-index:-4;
+
+}
+
+.cloud{
+
+    position:fixed;
+
+    background:white;
+
+    opacity:.15;
+
+    border-radius:100px;
+
+}
+
+.cloud::before{
+
+    content:"";
+
+    position:absolute;
+
+    background:white;
+
+    border-radius:50%;
+
+}
+
+.c1{
+
+    width:180px;
+
+    height:60px;
+
+    top:150px;
+
+    left:-250px;
+
+    animation:cloud1 35s linear infinite;
+
+}
+
+.c1::before{
+
+    width:80px;
+
+    height:80px;
+
+    left:25px;
+
+    top:-30px;
+
+}
+
+.c2{
+
+    width:220px;
+
+    height:65px;
+
+    top:270px;
+
+    left:-280px;
+
+    animation:cloud2 45s linear infinite;
+
+}
+
+.c2::before{
+
+    width:90px;
+
+    height:90px;
+
+    left:55px;
+
+    top:-35px;
+
+}
+
+@keyframes cloud1{
+
+    to{
+
+        transform:translateX(1800px);
+
+    }
+
+}
+
+@keyframes cloud2{
+
+    to{
+
+        transform:translateX(1900px);
+
+    }
+
+}
+
+/* ========================= */
+/* PAGE */
+/* ========================= */
+
+.page{
+
+    display:none;
+
+    min-height:100vh;
+
+    width:100%;
+
+    padding:30px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.active{
+
+    display:flex;
+
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card{
+
+    width:90%;
+
+    max-width:550px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,.25);
+
+}
+
+/* ========================= */
+/* TEXT */
+/* ========================= */
+
+h1{
+
+    font-size:65px;
+
+    font-family:'Dancing Script',cursive;
+
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* ========================= */
+/* INPUT */
+/* ========================= */
+
+input{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+#error{
+
+    margin-top:15px;
+
+    color:#ffd5d5;
+
+    font-weight:bold;
+
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
+button{
+
+    margin-top:25px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:white;
+
+    color:#665dff;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+/* ========================= */
+/* HỘP QUÀ */
+/* ========================= */
+
+.gift-box{
+
+    position:relative;
+
+    width:180px;
+
+    height:180px;
+
+    margin-top:40px;
+
+    cursor:pointer;
+
+    animation:giftJump 2s infinite;
+
+}
+
+.box{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:180px;
+
+    height:120px;
+
+    background:#ff8fc8;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.box::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:22px;
+
+    height:120px;
+
+    background:#ffe57a;
+
+}
+
+.lid{
+
+    position:absolute;
+
+    top:25px;
+
+    left:-5px;
+
+    width:190px;
+
+    height:42px;
+
+    background:#ff6eb4;
+
+    border-radius:12px;
+
+    transition:.8s;
+
+}
+
+.lid::before{
+
+    content:"🎀";
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:-28px;
+
+    font-size:34px;
+
+}
+
+@keyframes giftJump{
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+/* ========================= */
+/* PHONG THƯ */
+/* ========================= */
+
+.letter{
+
+    font-size:120px;
+
+    cursor:pointer;
+
+    animation:letterFloat 3s infinite;
+
+}
+
+@keyframes letterFloat{
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+#letterContent{
+
+    display:none;
+
+    margin-top:30px;
+
+    width:90%;
+
+    max-width:650px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 15px 25px rgba(0,0,0,.25);
+
+}
+
+/* ========================= */
+/* BÁNH SINH NHẬT */
+/* ========================= */
+
+.cake{
+
+    position:relative;
+
+    width:220px;
+
+    height:220px;
+
+    margin:40px auto;
+
+}
+
+.bottom-layer{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:220px;
+
+    height:90px;
+
+    background:#ff9dcb;
+
+    border-radius:12px;
+
+}
+
+.bottom-layer::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:18px;
+
+    width:100%;
+
+    height:18px;
+
+    background:white;
+
+    border-radius:20px;
+
+}
+
+.top-layer{
+
+    position:absolute;
+
+    bottom:80px;
+
+    left:35px;
+
+    width:150px;
+
+    height:70px;
+
+    background:#ffc8e4;
+
+    border-radius:12px;
+
+}
+
+.top-layer::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:15px;
+
+    width:100%;
+
+    height:15px;
+
+    background:white;
+
+    border-radius:20px;
+
+}
+
+/* ========================= */
+/* NẾN */
+/* ========================= */
+
+.candle{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    bottom:145px;
+
+    width:12px;
+
+    height:45px;
+
+    background:#ffe27d;
+
+    border-radius:5px;
+
+    z-index:5;
+
+}
+
+.flame{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:-24px;
+
+    width:24px;
+
+    height:34px;
+
+    background:orange;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    box-shadow:0 0 20px gold;
+
+    animation:flicker .45s infinite alternate;
+
+    z-index:999;
+
+}
+
+@keyframes flicker{
+
+    0%{
+
+        transform:translateX(-50%) scale(1);
+
+    }
+
+    100%{
+
+        transform:translateX(-50%) scale(1.2);
+
+    }
+
+}
+
+/* ========================= */
+/* ĐIỀU ƯỚC */
+/* ========================= */
+
+#wishText{
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    animation:fadeIn 1s;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+/* ========================= */
+/* LỜI CHÚC CUỐI */
+/* ========================= */
+
+#finishPage .card{
+
+    max-width:700px;
+
+}
+
+#finishPage h2{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
+
+#finishPage p{
+
+    font-size:20px;
+
+    line-height:2;
+
+}
+
+/* ========================= */
+/* TRANG KẾT */
+/* ========================= */
+
+#endPage{
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+#endPage h1{
+
+    font-size:80px;
+
+    margin-bottom:20px;
+
+}
+
+#endPage h2{
+
+    max-width:700px;
+
+    line-height:1.6;
+
+    margin-bottom:25px;
+
+}
+
+#endPage p{
+
+    max-width:650px;
+
+    line-height:1.8;
+
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.footer{
+
+    position:fixed;
+
+    bottom:15px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:15px;
+
+    opacity:.8;
+
+}
+
+/* ========================= */
+/* HIỆU ỨNG */
+/* ========================= */
+
+.fade{
+
+    animation:fade .8s;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width:768px){
+
+    .page{
+
+        padding:20px;
+
+    }
+
+    .card{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+    h1{
+
+        font-size:42px;
+
+    }
+
+    h2{
+
+        font-size:24px;
+
+    }
+
+    p{
+
+        font-size:17px;
+
+        line-height:1.7;
+
+    }
+
+    button{
+
+        width:100%;
+
+        font-size:16px;
+
+    }
+
+    input{
+
+        font-size:16px;
+
+    }
+
+    .moon{
+
+        width:80px;
+
+        height:80px;
+
+        top:20px;
+
+        right:20px;
+
+    }
+
+    .gift-box{
+
+        transform:scale(.8);
+
+    }
+
+    .cake{
+
+        transform:scale(.8);
+
+    }
+
+    .letter{
+
+        font-size:90px;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    h1{
+
+        font-size:36px;
+
+    }
+
+    h2{
+
+        font-size:21px;
+
+    }
+
+    p{
+
+        font-size:15px;
+
+    }
+
+    .cake{
+
+        transform:scale(.7);
+
+    }
+
+    .gift-box{
+
+        transform:scale(.7);
+
+    }
+
+}
